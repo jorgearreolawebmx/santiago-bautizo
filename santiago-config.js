@@ -88,7 +88,7 @@ window.SANTIAGO = {
     "telefono": "961 380 5924",
     "web": "https://invitaxalapa.jorge-arreola-fotografia.com/#invitaciones"
   },
-  "musica": "assets/cancion.mp3",
+  "musica": "assets/cancion.mp3?v=indie1",
   "familia": [
     {
       "intro": "Con la bendición de Dios y el amor de",
